@@ -9,6 +9,8 @@ figmaEmbed: https://www.figma.com/embed?embed_host=share&url=https%3A%2F%2Fwww.f
 
 Because the `.card` component has so many possible permutations, it can be helpful to provide examples of certain styles.
 
+For a card that opens to reveal instructions, see the [expandable setup card](~/src/patterns/setup-card.md).
+
 ## Content type card
 
 This card type contains a super title labelled by the card's type, a title, an icon, and a section to place metadata specific to the content type. Its footer has two sections: a lefthand section for status and progress, and a righthand section for buttons. It also uses border atomics to create a lefthand border.
