@@ -14,6 +14,7 @@ import { initLayoutPageControls } from './scripts/layout-page';
 import { handleFullScreenNavButton } from './scripts/mobile-navigation';
 import { initReadingDirectionButtons } from './scripts/direction-buttons';
 import { initAdaptiveGridDemos } from './scripts/adaptive-grid-demo';
+import { initCopyEndpoint } from './scripts/copy-endpoint';
 
 // Run layout-state restoration as early as possible so any previously
 // selected layout is applied to <html> before the first paint, avoiding a
@@ -33,3 +34,4 @@ handleFullScreenNavButton();
 initLayout();
 initReadingDirectionButtons();
 initAdaptiveGridDemos();
+initCopyEndpoint();
