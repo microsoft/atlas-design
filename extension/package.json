@@ -2,7 +2,7 @@
 	"name": "atlas-design-system-tools",
 	"displayName": "Atlas Design System Tools",
 	"description": "VSCode tooling for using the Atlas Design System.",
-	"version": "0.0.12",
+	"version": "0.0.13",
 	"preview": true,
 	"private": true,
 	"publisher": "docsmsft",
@@ -54,10 +54,10 @@
 		"@typescript-eslint/eslint-plugin": "^5.60.1",
 		"@typescript-eslint/parser": "^5.60.1",
 		"@vscode/test-electron": "^2.3.3",
-		"@vscode/vsce": "^4.0.0",
+		"@vscode/vsce": "^4.1.1",
 		"esbuild": "^0.28.1",
 		"eslint": "^8.43.0",
-		"glob": "^13.0.6",
+		"glob": "^14.0.7",
 		"mocha": "^12.0.3",
 		"typescript": "^5.1.5"
 	}
