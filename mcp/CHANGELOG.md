@@ -1,5 +1,11 @@
 # @microsoft/atlas-mcp
 
+## 1.1.1
+
+### Patch Changes
+
+- 74c4e47: Update MCP runtime and development dependencies to address security advisories.
+
 ## 1.1.0
 
 ### Minor Changes
