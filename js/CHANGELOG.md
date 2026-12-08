@@ -1,5 +1,11 @@
 # @microsoft/atlas-js
 
+## 5.1.2
+
+### Patch Changes
+
+- 74c4e47: Update MCP runtime and development dependencies to address security advisories.
+
 ## 5.1.1
 
 ### Patch Changes

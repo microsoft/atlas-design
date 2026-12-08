@@ -1,5 +1,11 @@
 # @microsoft/atlas-css
 
+## 7.2.1
+
+### Patch Changes
+
+- 74c4e47: Update MCP runtime and development dependencies to address security advisories.
+
 ## 7.2.0
 
 ### Minor Changes
