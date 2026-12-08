@@ -129,4 +129,38 @@ $sc-active-color: tokens.$text-invert !default;
 			padding: $sc-padding-lg;
 		}
 	}
+
+	&.segmented-controls-underlined {
+		grid-template-columns: max-content minmax(0, 1fr) max-content;
+		gap: 0;
+
+		.segmented-control-list {
+			border: none;
+			border-block-end: $sc-border;
+			border-radius: 0;
+			overflow-x: auto;
+		}
+
+		.segmented-control {
+			flex-shrink: 0;
+			padding: $sc-padding-sm;
+			border-block-end: tokens.$border-width-md solid transparent;
+			border-radius: 0;
+			color: tokens.$text;
+
+			@include mixins.focus-visible() {
+				outline-color: currentColor;
+			}
+		}
+
+		.segmented-control[aria-selected='true'] {
+			border-block-end-color: currentColor;
+			background-color: transparent;
+			color: $sc-font-color;
+
+			@include mixins.forced-colors {
+				color: Highlight;
+			}
+		}
+	}
 }
