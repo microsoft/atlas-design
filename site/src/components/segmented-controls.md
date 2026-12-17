@@ -92,3 +92,7 @@ The segmented controls component is a tabs-like widget, containing a list of but
 	</div>
 </tab-container>
 ```
+
+### Underlined tabs
+
+Add `.segmented-controls-underlined` to `.segmented-controls` to mark the selected tab with an underline instead of a filled pill. The tab list scrolls horizontally when the labels do not fit; previous and next buttons are optional. See the [expandable setup card](~/src/patterns/setup-card.md) for a working example.

@@ -61,6 +61,7 @@ const pathnames = [
 	'/components/tree.html',
 	'/patterns/article-header.html',
 	'/patterns/chat.html',
+	'/patterns/setup-card.html',
 	'/patterns/thread-history.html',
 	'/tokens/overview.html',
 	'/tokens/animation.html',
