@@ -34,14 +34,14 @@ jobs:
 
       - name: Generate GitHub App token
         id: app-token
-        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3
+        uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3
         with:
           client-id: ${{ vars.ATLAS_CHANGESETS_APP_CLIENT_ID }}
           private-key: ${{ secrets.ATLAS_CHANGESETS_APP_PRIVATE_KEY }}
 
       # https://github.com/changesets/action
       - name: Create or update Changesets version PR
-        uses: changesets/action@ae32849d5ba541f9ae29e40e22a623bc13562f51 # v2.1.2
+        uses: changesets/action@8e7ff653316c02f4d48119ea3c54515d9625d65a # v2.2.0
         env:
           HOME: ${{ github.workspace }} # https://github.com/changesets/action/issues/147
           GITHUB_TOKEN: ${{ steps.app-token.outputs.token }}
